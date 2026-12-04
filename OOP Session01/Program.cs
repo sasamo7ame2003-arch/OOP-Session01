@@ -1,4 +1,6 @@
-﻿using System.Runtime.Intrinsics.X86;
+﻿using OOP_Session01.i;
+
+using System.Runtime.Intrinsics.X86;
 using System.Security.Principal;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
@@ -18,24 +20,45 @@ namespace OOP_Session01
 
             #region Question2
             //a) Identify at least three problems with this design from an encapsulation perspective.
-           1- All fields are public, so anyone can access and modify them directly from outside the struct
-            
-           2-There is no validation to ensure that Weight is greater than zero
+            //1- All fields are public, so anyone can access and modify them directly from outside the struct
 
-           3-All fields are public, so anyone can modify the DeliveryFee directly without any restrictions.
+            //2-There is no validation to ensure that Weight is greater than zero
 
-            //) How can private fields and public properties improve this design?
-            1. Convert Public Fields into Private Fields to hide the data.
+            //3-All fields are public, so anyone can modify the DeliveryFee directly without any restrictions.
 
-            2. Use Properties to control access to the data.
+            // //) How can private fields and public properties improve this design?
+            // 1. Convert Public Fields into Private Fields to hide the data.
 
-            3. Add Validation to prevent invalid values, such as negative Weight or DeliveryFee.
+            // 2. Use Properties to control access to the data.
 
-
-        #endregion
+            // 3. Add Validation to prevent invalid values, such as negative Weight or DeliveryFee.
 
 
+            #endregion
 
+            #region Question3
+
+           
+            DeliveryAddress address1 = new DeliveryAddress("Cairo", "Tahrir Street", 10);
+
+            DeliveryAddress address2 = address1;
+
+
+            address2.City = "Fayoum";
+            address2.Street = "El Gomhoria Street";
+            address2.BuildingNumber = 20;
+
+            Console.WriteLine("Original Address:");
+            Console.WriteLine(address1.GetFullAddress());
+
+            Console.WriteLine("Copied Address:");
+            Console.WriteLine(address2.GetFullAddress());
+
+
+            #endregion
+
+
+
+        }
     }
-}
 }
