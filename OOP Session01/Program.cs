@@ -38,26 +38,48 @@ namespace OOP_Session01
 
             #region Question3
 
-           
-            DeliveryAddress address1 = new DeliveryAddress("Cairo", "Tahrir Street", 10);
 
-            DeliveryAddress address2 = address1;
+            //DeliveryAddress address1 = new DeliveryAddress("Cairo", "Tahrir Street", 10);
+
+            //DeliveryAddress address2 = address1;
 
 
-            address2.City = "Fayoum";
-            address2.Street = "El Gomhoria Street";
-            address2.BuildingNumber = 20;
+            //address2.City = "Fayoum";
+            //address2.Street = "El Gomhoria Street";
+            //address2.BuildingNumber = 20;
 
-            Console.WriteLine("Original Address:");
-            Console.WriteLine(address1.GetFullAddress());
+            //Console.WriteLine("Original Address:");
+            //Console.WriteLine(address1.GetFullAddress());
 
-            Console.WriteLine("Copied Address:");
-            Console.WriteLine(address2.GetFullAddress());
+            //Console.WriteLine("Copied Address:");
+            //Console.WriteLine(address2.GetFullAddress());
 
 
             #endregion
 
+            #region Question4
 
+
+            DeliveryAddress destination = new DeliveryAddress("Cairo", "Tahrir Street", 10);
+
+            Shipment shipment1 = new Shipment(
+                "SH001",
+                "Laptop",
+                3.5,
+                20,
+                destination
+            );
+
+
+            Console.WriteLine($"Tracking Code: {shipment1.TrackingCode}");
+            Console.WriteLine($"Description: {shipment1.Description}");
+            Console.WriteLine($"Weight: {shipment1.Weight}");
+            Console.WriteLine($"Delivery Fee: {shipment1.DeliveryFee}");
+            
+            Console.WriteLine($"Estimated Cost: {shipment1.EstimatedCost}");
+
+
+            #endregion
 
         }
     }

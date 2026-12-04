@@ -6,20 +6,25 @@ namespace OOP_Session01.i
 {
     public struct DeliveryAddress
     {
-        public string City;
-        public string Street;
-        public int BuildingNumber;
+        #region Question3
+        //public string City;
+        //public string Street;
+        //public int BuildingNumber;
 
-        public DeliveryAddress(string city, string street, int buildingNumber)
-        {
-            City = city;
-            Street = street;
-            BuildingNumber = buildingNumber;
-        }
+        //public DeliveryAddress(string city, string street, int buildingNumber)
+        //{
+        //    City = city;
+        //    Street = street;
+        //    BuildingNumber = buildingNumber;
+        //}
 
-        public string GetFullAddress()
-        {
-            return $"{City}, {Street}, {BuildingNumber}";
-        }
+        //public string GetFullAddress()
+        //{
+        //    return $"{City}, {Street}, {BuildingNumber}";
+
+        //}
+        #endregion 
+
     }
+
 }
